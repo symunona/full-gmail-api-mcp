@@ -1,0 +1,15 @@
+[Unit]
+Description=Gmail MCP Server (HTTP mode)
+Documentation=https://github.com/YOUR_USER/gmail-mcp-server
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=%h/.gmail-mcp/venv/bin/python %h/.gmail-mcp/server.py --http --port 8765
+WorkingDirectory=%h/.gmail-mcp
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

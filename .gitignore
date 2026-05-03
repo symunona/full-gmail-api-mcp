@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OAuth credentials — never commit these
+credentials.json
+accounts/
+
+# Editor
+.vscode/
+.idea/
+*.swp

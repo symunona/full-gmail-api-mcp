@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gmail-full": {
+      "command": "/home/symunona/dev/tmp/gmail-api-claude/venv/bin/python",
+      "args": ["/home/symunona/dev/tmp/gmail-api-claude/server.py"]
+    }
+  }
+}
