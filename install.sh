@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Gmail MCP Server — one-line installer
-# From internet: curl -fsSL https://raw.githubusercontent.com/YOUR_USER/gmail-mcp-server/main/install.sh | bash
+# From internet: curl -fsSL https://raw.githubusercontent.com/symunona/full-gmail-api-mcp/main/install.sh | bash
 # Locally:       bash install.sh
 set -euo pipefail
 
 INSTALL_DIR="${GMAIL_MCP_DIR:-$HOME/.gmail-mcp}"
-REPO_URL="${GMAIL_MCP_REPO:-https://github.com/YOUR_USER/gmail-mcp-server}"
+REPO_URL="${GMAIL_MCP_REPO:-https://github.com/symunona/full-gmail-api-mcp}"
 SERVICE_NAME="gmail-mcp"
 MCP_JSON="${CLAUDE_MCP_JSON:-$HOME/.claude/.mcp.json}"
 

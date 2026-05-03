@@ -5,7 +5,7 @@ Full Gmail API as a Claude Code MCP server. Multi-account. Filter management. Ze
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USER/gmail-mcp-server/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/symunona/full-gmail-api-mcp/main/install.sh | bash
 ```
 
 Or locally: `bash install.sh`
